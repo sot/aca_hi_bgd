@@ -29,6 +29,10 @@
 <div class="container-md content-container">
 
 <A href="../../../index.html">Back to top index</A>
+{% if obsid > 0 %}
+{% set mica_id = "%05d"|format(obsid) %}
+ | <A href="https://icxc.harvard.edu/aspect/mica_reports/{{ mica_id[:2] }}/{{ mica_id }}/index.html">MICA report for obsid {{ obsid }}</A>
+{% endif %}
 <BR></BR>
 
 
